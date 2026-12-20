@@ -21,7 +21,8 @@ Free, open source, and updated by the community. If it helps you, **star the rep
 
 | Guide | File | Website |
 |---|---|---|
-| **Open internships, August 2025** | [`August.md`](August.md) | [Read online →](https://nishant-government-internships-2025.vercel.app/august/) |
+| **Internship calendar 2027** | [`Internship-Calendar-2027.md`](Internship-Calendar-2027.md) | [Read online →](https://nishant-government-internships-2025.vercel.app/internship-calendar-2027/) |
+| **August 2025 list (archive)** | [`August.md`](August.md) | [Read online →](https://nishant-government-internships-2025.vercel.app/august/) |
 
 <!-- generated:end -->
 

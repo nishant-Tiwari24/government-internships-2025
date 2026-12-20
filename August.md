@@ -1,3 +1,5 @@
+> **Archive:** this list is from August 2025 and most deadlines have passed. For current windows, see the **[Government Internship Calendar 2027](Internship-Calendar-2027.md)**.
+
 
 ## Top Open Internships – India, August 2025
 
